@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JUCERPROJECT id="NvLvl1" name="Nivelador Vocal" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="MiEstudio"
+              pluginFormats="buildVST3,buildStandalone" pluginManufacturerCode="Mies" pluginCode="Nivo"
+              pluginVST3Category="Fx,Dynamics" cppLanguageStandard="17">
+  <MAINGROUP id="main" name="NiveladorVocal">
+    <GROUP id="src" name="Source">
+      <FILE id="p1" name="PluginProcessor.cpp" compile="1" resource="0" file="Source/PluginProcessor.cpp"/>
+      <FILE id="p2" name="PluginProcessor.h" compile="0" resource="0" file="Source/PluginProcessor.h"/>
+      <FILE id="e1" name="PluginEditor.cpp" compile="1" resource="0" file="Source/PluginEditor.cpp"/>
+      <FILE id="e2" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+      <FILE id="l1" name="Leveler.h" compile="0" resource="0" file="Source/Leveler.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_WEB_BROWSER="0" JUCE_USE_CURL="0" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022">
+      <CONFIGURATIONS>
+        <CONFIGURATION name="Debug" isDebug="1" targetName="Nivelador Vocal"/>
+        <CONFIGURATION name="Release" isDebug="0" targetName="Nivelador Vocal"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS><MODULEPATH id="juce_audio_basics" path="../../modules"/><MODULEPATH id="juce_audio_devices" path="../../modules"/><MODULEPATH id="juce_audio_formats" path="../../modules"/><MODULEPATH id="juce_audio_plugin_client" path="../../modules"/><MODULEPATH id="juce_audio_processors" path="../../modules"/><MODULEPATH id="juce_audio_utils" path="../../modules"/><MODULEPATH id="juce_core" path="../../modules"/><MODULEPATH id="juce_data_structures" path="../../modules"/><MODULEPATH id="juce_events" path="../../modules"/><MODULEPATH id="juce_graphics" path="../../modules"/><MODULEPATH id="juce_gui_basics" path="../../modules"/><MODULEPATH id="juce_gui_extra" path="../../modules"/></MODULEPATHS>
+    </VS2022>
+    <XCODE_MAC targetFolder="Builds/MacOSX">
+      <CONFIGURATIONS>
+        <CONFIGURATION name="Debug" isDebug="1" targetName="Nivelador Vocal"/>
+        <CONFIGURATION name="Release" isDebug="0" targetName="Nivelador Vocal"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS><MODULEPATH id="juce_audio_basics" path="../../modules"/><MODULEPATH id="juce_audio_devices" path="../../modules"/><MODULEPATH id="juce_audio_formats" path="../../modules"/><MODULEPATH id="juce_audio_plugin_client" path="../../modules"/><MODULEPATH id="juce_audio_processors" path="../../modules"/><MODULEPATH id="juce_audio_utils" path="../../modules"/><MODULEPATH id="juce_core" path="../../modules"/><MODULEPATH id="juce_data_structures" path="../../modules"/><MODULEPATH id="juce_events" path="../../modules"/><MODULEPATH id="juce_graphics" path="../../modules"/><MODULEPATH id="juce_gui_basics" path="../../modules"/><MODULEPATH id="juce_gui_extra" path="../../modules"/></MODULEPATHS>
+    </XCODE_MAC>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
